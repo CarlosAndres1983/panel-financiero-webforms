@@ -90,6 +90,7 @@ WebPanel/
   Web.config                        Conexión, cultura es-CL, UTF-8
 docs/
   CHULETA-WEBFORMS.md               Resumen para repasar y depurar
+  GUIA-ESTILOS.md                   Cómo se estilan los controles (diseñador vs CSS)
   img/                              Capturas
 run.ps1                             Levanta IIS Express y abre el navegador
 ```
@@ -157,6 +158,7 @@ Está en `WebPanel/Web.config`, nombre `Panel`:
 
 ## Puntos que conviene saber de memoria
 
+- El diseñador de Web Forms muestra los controles **sin CSS**; el estilo real se ve con **F5 + F12** en el navegador.
 - `IsPostBack`: `False` en la primera carga, `True` en cada clic. Carga combos solo cuando es `False`.
 - `ViewState`: viaja al cliente y vuelve; úsalo para cosas pequeñas de la página (el orden de la grilla), no para datos sensibles.
 - `Session`: por usuario; `Application`/`Module`: por proceso (shared).
@@ -165,6 +167,8 @@ Está en `WebPanel/Web.config`, nombre `Panel`:
 - En Web Forms no hay `MessageBox`: se usa un `Label`/`Panel` de alerta o `Response.Write`.
 
 La chuleta completa, con el ciclo de vida, los eventos del `GridView`, errores típicos y cómo depurar, está en **[`docs/CHULETA-WEBFORMS.md`](docs/CHULETA-WEBFORMS.md)**.
+
+Si tu duda es el estilo —por qué el diseñador se ve “pelado”, dónde está el CSS de cada control y cómo inspeccionarlo— empieza por **[`docs/GUIA-ESTILOS.md`](docs/GUIA-ESTILOS.md)**. Incluye el recorrido completo de `Inicio.aspx`, el mapa de clases de `site.css` y un ejercicio de 10 minutos.
 
 ## Notas
 
