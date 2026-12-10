@@ -1,0 +1,52 @@
+<%@ Master Language="VB" CodeBehind="Site.master.vb" Inherits="WebPanel.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panel Financiero · Web Forms</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234338ca'/%3E%3Cpath d='M4 17l5-5 3 3 7-7' stroke='white' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="<%= ResolveUrl("~/Content/site.css") %>" />
+</head>
+<body>
+    <form id="frmPrincipal" runat="server">
+
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a class="brand" href="<%= ResolveUrl("~/Inicio.aspx") %>">
+                    <span class="brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 17l6-6 4 4 8-8" />
+                            <path d="M17 7h4v4" />
+                        </svg>
+                    </span>
+                    <span class="brand-text">
+                        <strong>Panel Financiero</strong>
+                        <small>Web Forms · VB.NET</small>
+                    </span>
+                </a>
+
+                <nav class="nav">
+                    <a id="lnkInicio" runat="server" href="~/Inicio.aspx">Inicio</a>
+                    <a id="lnkPropuestas" runat="server" href="~/Propuestas.aspx">Propuestas</a>
+                    <a id="lnkNueva" runat="server" class="btn btn-primary btn-sm" href="~/PropuestaNueva.aspx">+ Nueva propuesta</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <asp:ContentPlaceHolder ID="Contenido" runat="server" />
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <span>Práctica de ASP.NET Web Forms · datos 100% ficticios</span>
+                <span>Base <code>PanelFinanciero</code> · SQL Server Express</span>
+            </div>
+        </footer>
+
+    </form>
+</body>
+</html>

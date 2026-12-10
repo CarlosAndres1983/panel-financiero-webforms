@@ -1,0 +1,11 @@
+# Visual Studio / MSBuild
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.log
+
+# IIS Express
+*.pdb
